@@ -1,0 +1,436 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: aliceblue;
+    font-size: 18px;
+    font-family: "Open Sans", sans-serif;
+}
+
+header {
+    background-image: url(./images/bg-hero-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    padding: 70px ;
+    margin-bottom: 20px;
+    background-color: hsl(322, 100%, 98%);
+
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0;
+    margin-bottom: 150px;
+    
+}
+.head .btn1 {
+    width: 150px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    font-weight: bold;
+    background-color: #fff;
+    color: hsl(192, 100%, 9%);
+    box-shadow: 0px 0px 10px  rgb(204, 201, 201);
+    border: none;
+}
+.head .btn1:hover{
+    cursor: pointer;
+    color: darkcyan;
+}
+.sect-pr {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    align-items: center;
+    gap: 40px;
+    
+}
+.block1-right{
+    width: 50%;
+}
+.block1{
+    width: 60%;
+}
+.block1-right h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.block1-right p {
+    color: hsl(192, 100%, 9%);
+    margin-bottom: 20px;
+}
+.block1-right .btn2 {
+    width: 300px;
+    min-width: 200px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    font-weight: 700;
+    padding: 10px;
+    background-color: hsl(322, 100%, 66%);
+    color: #fff;
+    border: none;
+}
+.block1-right .btn2:hover, .block5 button:hover {
+    cursor: pointer;
+    background-color: hsl(322, 100%, 73%);
+}
+.sect-pr .block1-img {
+    width: 50%;
+}
+.block1-img img {
+    width: 100%;
+}
+main {
+    margin-top: 20px;
+    padding:  10px 80px;
+}
+.sect-dex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px  rgb(204, 201, 201);
+}
+.sect-dex h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.sect-dex p {
+    font-size: 20px;
+    color: #777;
+}
+.block2{
+    width: 77%;
+}
+.sect-dex img {
+    width: 50%;
+}
+.sect-tr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 40px;
+    box-shadow: 0px 0px 10px  rgb(204, 201, 201);
+}
+.sect-tr h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.sect-tr p {
+    color: #777;
+}
+.block3 {
+    width: 72%;
+}
+.sect-tr img {
+    width: 50%;
+}
+.sect-qtr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 70px;
+    box-shadow: 0px 0px 10px  rgb(204, 201, 201);
+}
+.sect-qtr h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.sect-qtr p {
+    color: #777;
+}
+.block4 {
+    width: 67%;
+}
+.sect-qtr img {
+    width: 50%;
+}
+.sect-cenq{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 180px;
+}
+.sect-cenq .block5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 50px;
+    width: 50%;
+    height: 240px;
+    position: absolute;
+    top: 180px;
+    padding: 40px 0;
+    background-color: #fff;
+    box-shadow: 0px 0px 1px  rgb(204, 201, 201);
+}
+.sect-cenq h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.sect-cenq img {
+    width: 50%;
+}
+.block5 button {
+    width: 230px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    font-weight: 700;
+    padding: 10px;
+    background-color: hsl(322, 100%, 66%);
+    color: #fff;
+    border: none;
+}
+.footer {
+    background-color: hsl(192, 100%, 9%);
+    color: #fff;
+    padding: 80px 30px 10px 30px;
+    margin-top: 120px;
+}
+.footer-element {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+.element-paragh {
+    display: flex;
+    align-items: start;
+    gap: 30px;
+    width: 65%;
+}
+.footer-element img {
+    width: 200px;
+    height: 300px;
+}
+.icon1, .icon2, .icon3{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+}
+.element1 {
+    width: 450px;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.liste {
+    list-style: none;
+    line-height: 1.8;
+}
+.liste li:hover{
+    cursor: pointer;
+    color: hsl(322, 100%, 66%);
+    text-decoration: underline;
+}
+.icons{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.icon1:hover, .icon2:hover, .icon3:hover {
+    border-color: hsl(322, 100%, 66%)
+}
+.element1 p {
+    display: flex;
+    gap: 10px;
+}
+.copyright {
+    display: flex;
+    justify-content: end;
+} 
+
+@media (max-width: 1440px) {
+    main {
+        padding: 10px 50px;
+    }
+    .sect-pr{
+        gap: 0;
+    }
+    .sect-pr .block1{
+        width: 100%;
+    }
+}
+
+@media (max-width: 1024px) {
+    main {
+        padding: 10px 40px;
+    }
+    .sect-cenq .block5 {
+        width: 85%;
+    }
+    .footer-element{
+        gap: 0;
+        flex-direction: column;
+    }
+    .footer-element img {
+        width: 150px;
+        height: 300px;
+    }
+    .element1 {
+        line-height: 1.5;
+    }
+    .liste {
+        line-height: 2.2;
+    }
+
+    .element-paragh {
+        width: 100%;
+        align-items: start;
+        gap: 40px;
+    }
+    .icons {
+        margin-left: 170px;
+        margin-top: 0;
+    }
+    .copyright {
+        padding-top: 70px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .head {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        padding: 40px 0;
+        margin-bottom: 150px;
+    }
+    .head .btn1 {
+        padding: 10px 0;
+    }
+    .sect-pr {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .block1-right, .block1, .sect-pr .block1-img {
+        width: 100%;
+    }
+    .sect-dex, .sect-qtr {
+        flex-direction: column-reverse;
+    }
+    .sect-dex img, .sect-qtr img {
+        width: 100%;
+    }
+    .block2, .block4, .block3 {
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+    }
+    .sect-tr {
+        flex-direction: column;
+    }
+    .sect-tr img {
+        width: 100%;
+    }
+    .sect-cenq .block5 {
+        width: 90%;
+    }
+    .sect-cenq h2 {
+        font-size: 1.5rem;
+    }
+    .element-paragh {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .footer-element img {
+        width: auto;
+        height: auto;
+        margin-left: -450px;
+    }
+    .element1{
+        width: auto;
+        align-items: center;
+    }
+    .icons{
+        margin: 0;
+        padding-top: 30px;
+        justify-content: center;
+    }
+    .copyright {
+        text-align: center;
+        justify-content: center;
+        margin-bottom: 30px;
+    } 
+   
+}
+
+@media (max-width: 425px) {
+    header {
+        padding: 10px;
+    }
+    .head {
+        margin-bottom: 50px;
+    }
+    .sect-dex {
+        margin-top: 70px;
+    }
+    .block1-right .btn2 {
+        width: auto;
+    }
+    .block1-right h1 {
+        font-size: 2.5rem;
+    }
+    .sect-qtr h2, .sect-tr h2, .sect-dex h2 {
+        font-size: 1.5rem;
+    }
+    .sect-qtr, .sect-tr, .sect-dex {
+        gap: 0;
+        padding: 10px;
+    }
+    .sect-cenq .block5 {
+        text-align: center;
+        width: 100%;
+    }
+    .footer {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .footer-element img {
+        width: 150px;
+        margin-right: -290px;
+    }
+    .block5 button {
+        width: 200px;
+    }
+    
+} */
