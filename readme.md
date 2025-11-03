@@ -35,3 +35,5 @@ Le responsive est géré principalement par les media queries à **1200px** et *
     * Les blocs de contenu (`.element1`, `.liste`, `.icons`) utilisent `margin-left: auto; margin-right: auto;` pour se centrer **dans l'espace disponible** sous le logo, réalisant ainsi l'effet de double alignement désiré.
 
 ---
+# Le projet :
+![La capture du haeder de la page](./images/Capture.png)

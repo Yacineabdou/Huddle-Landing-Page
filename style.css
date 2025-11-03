@@ -53,7 +53,10 @@ header {
     align-items: center;
     gap: 40px;
 }
-.block1-right, .sect-pr .block1-img {
+.block1-right {
+    width: 30%;
+}
+ .sect-pr .block1-img {
     width: 50%; /* Maintenir la division 50/50 sur desktop */
 }
 .block1-right h1 {
