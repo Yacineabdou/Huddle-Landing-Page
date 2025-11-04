@@ -42,6 +42,7 @@ header {
     border: none;
     padding: 10px 0;
 }
+
 .head .btn1:hover{
     cursor: pointer;
     color: darkcyan;
